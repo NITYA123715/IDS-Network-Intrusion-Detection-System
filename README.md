@@ -1,19 +1,29 @@
-# Intrusion Detection System (IDS)
+# 🔐 Network Intrusion Detection System
 
-A Machine Learning based Network Intrusion Detection System capable of manual analysis, batch CSV processing and real-time packet monitoring.
+## 📌 Description
+This project is a Machine Learning-based Intrusion Detection System that identifies malicious network traffic.
 
-## Key Features
-- Random Forest based attack classification
-- Real-time packet capture using Scapy
-- Batch processing of CSV network data
-- GUI-based monitoring interface (Tkinter)
+## 🚀 Features
+- Detects normal and attack traffic
+- Uses supervised ML algorithms
+- Data preprocessing and model training
+- Accuracy evaluation
 
-## Tech Stack
-Python | Scikit-learn | Pandas | Scapy | Tkinter
+## 🛠️ Tech Stack
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
 
-## How to Run
+## 📊 Output
+(Add screenshots here)
 
-```bash
-pip install -r requirements.txt
-python ids_unified_both_modes.py
-```
+## ▶️ How to Run
+1. Install dependencies
+2. Run the Python file
+3. Check output results
+
+## 📚 Learning
+- Machine Learning concepts
+- Data preprocessing
+- Cybersecurity basics
